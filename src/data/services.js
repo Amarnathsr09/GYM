@@ -1,0 +1,98 @@
+import { Activity, Dumbbell, Flame, HeartPulse, PersonStanding, Timer, UserRound, Weight } from 'lucide-react';
+
+/**
+ * Services, in the order they appear on the site.
+ * Images live in /public/images/services/ (1200×900). Session formats and "what's included" are sample text — edit freely.
+ */
+export const services = [
+  {
+    slug: 'weight-lifting',
+    title: 'Weight Lifting',
+    icon: Weight,
+    image: 'images/services/weight-lifting.webp',
+    summary: 'Learn the snatch, clean & jerk and the big barbell lifts with expert technique coaching and safe progressions.',
+    overview: 'Coached Olympic-style and barbell lifting — from mobility and positions to the full lifts — so you build power, speed and confidence under the bar.',
+    includes: ['Technique coaching on snatch and clean & jerk', 'Squat, deadlift and press fundamentals', 'Mobility work for better positions', 'Progress tracked every session'],
+    idealFor: 'Anyone who wants to lift with confidence, from first-timers to experienced athletes.',
+    format: ['60-min sessions', 'Coach-led', 'Small groups'],
+  },
+  {
+    slug: 'personal-training',
+    title: 'Personal Training',
+    icon: UserRound,
+    image: 'images/services/personal-training.webp',
+    summary: 'One coach, one plan — built around your body, schedule and goals, with every session tracked.',
+    overview: 'Work one-on-one with a dedicated coach who assesses how you move, sets clear targets and adjusts your programme every week based on real progress.',
+    includes: ['Movement and posture assessment', 'Programme updated every week', 'Progress check-ins every 4 weeks', 'Nutrition and lifestyle guidance'],
+    idealFor: 'Beginners who want expert guidance, and experienced lifters chasing a specific goal.',
+    format: ['60-min sessions', '1:1 coaching', '3–5 days a week'],
+  },
+  {
+    slug: 'strength-training',
+    title: 'Strength Training',
+    icon: Dumbbell,
+    image: 'images/services/strength-training.webp',
+    summary: 'Build real, usable strength with structured barbell and dumbbell work, progressed safely week by week.',
+    overview: 'Learn the big lifts properly and get stronger on a structured plan. We coach technique first, then add load steadily so you keep progressing without getting hurt.',
+    includes: ['Technique coaching on squat, bench, deadlift and press', 'Periodised 8-week training blocks', 'Strength testing every cycle', 'Racks, barbells and plates for every level'],
+    idealFor: 'Anyone who wants to get stronger, protect their joints and build lasting muscle.',
+    format: ['75-min sessions', 'Small group of 6', '8-week blocks'],
+  },
+  {
+    slug: 'weight-loss-training',
+    title: 'Weight Loss Training',
+    icon: Flame,
+    image: 'images/services/weight-loss-training.webp',
+    summary: 'Sustainable fat loss through smart training, daily movement and simple nutrition habits — no crash diets.',
+    overview: 'A coached programme that combines strength work, conditioning and realistic nutrition habits so you lose fat steadily and keep it off.',
+    includes: ['Body composition check-ins', 'Mix of strength and conditioning', 'Habit-based nutrition coaching', 'Weekly accountability check-in'],
+    idealFor: 'People who want to lose fat at a steady pace and build habits that last.',
+    format: ['12-week programme', 'Coach-led', '3–4 sessions a week'],
+  },
+  {
+    slug: 'fitness',
+    title: 'Fitness',
+    icon: HeartPulse,
+    image: 'images/services/fitness.webp',
+    summary: 'All-round fitness that builds strength, stamina and energy for everyday life — scaled to your level.',
+    overview: 'Coached sessions that mix strength, conditioning and cardio so you feel fitter, move better and have more energy every day.',
+    includes: ['Full-body strength and conditioning', 'Cardio and stamina work', 'Scaled to your fitness level', 'Regular progress check-ins'],
+    idealFor: 'Anyone starting out, or getting back into regular training.',
+    format: ['45–60-min sessions', 'Coach-led', '3–5 days a week'],
+  },
+  {
+    slug: 'mobility-training',
+    title: 'Mobility Training',
+    icon: PersonStanding,
+    image: 'images/services/mobility-training.webp',
+    summary: 'Loosen stiff hips, shoulders and back, improve your posture and move pain-free in and out of the gym.',
+    overview: 'Guided mobility and stability work that improves your range of motion, posture and joint health — and makes every other workout feel better.',
+    includes: ['Joint-by-joint mobility routines', 'Posture and core stability', 'Stretching and foam-roller work', 'Routines you can do at home'],
+    idealFor: 'Desk workers, older adults and lifters who want to move freely.',
+    format: ['30–45-min sessions', 'Coach-led', '2–3 days a week'],
+  },
+  {
+    slug: 'functional-training',
+    title: 'Functional Training',
+    icon: Activity,
+    image: 'images/services/functional-training.webp',
+    summary: 'Train the movements you use every day — push, pull, carry, hinge, rotate — for a body that works well.',
+    overview: 'Kettlebells, sleds, ropes and bodyweight work that improve strength, balance and coordination, with plenty of mobility and core stability built in.',
+    includes: ['Kettlebell, sled and rope work', 'Mobility and core stability', 'Balance and coordination drills', 'Focus on injury resilience'],
+    idealFor: 'Busy professionals, older adults and athletes who want to move better.',
+    format: ['45-min sessions', 'Small groups', '2–4 days a week'],
+  },
+  {
+    slug: 'hiit-training',
+    title: 'HIIT Training',
+    icon: Timer,
+    image: 'images/services/hiit-training.webp',
+    summary: 'Short, intense intervals that build fitness fast — maximum results from minimum time.',
+    overview: 'Time-efficient interval sessions on bikes, rowers and bodyweight circuits, programmed so you push hard on the right days and recover on the others.',
+    includes: ['Work-to-rest intervals matched to your level', 'Bike, rower and bodyweight circuits', 'Scalable intensity for every level', 'Built-in recovery to prevent burnout'],
+    idealFor: 'Time-poor people who want a big training effect in 30 minutes.',
+    format: ['30-min sessions', 'Small groups', '2–3 days a week'],
+  },
+];
+
+export const getService = (slug) => services.find((service) => service.slug === slug);

@@ -1,0 +1,2 @@
+# Netlify: serve index.html for every route so /about, /blog/... work on refresh
+/*    /index.html   200
